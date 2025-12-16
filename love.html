@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love 💝</title>
+    <link rel="stylesheet" href="love.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Gift Box Page -->
+    <div id="giftPage" class="page gift-page active">
+        <div class="gift-container">
+            <h1 class="title">💝 A Special Gift For You 💝</h1>
+            <p class="subtitle">Click the gift box to open your surprise!</p>
+            
+            <div class="gift-box-wrapper">
+                <div class="gift-box" id="giftBox">
+                    <div class="ribbon"></div>
+                    <div class="ribbon-bow"></div>
+                    <div class="gift-text">CLICK ME!</div>
+                    
+                    <!-- Sparkles -->
+                    <div class="sparkle"></div>
+                    <div class="sparkle"></div>
+                    <div class="sparkle"></div>
+                    <div class="sparkle"></div>
+                    <div class="sparkle"></div>
+                    <div class="sparkle"></div>
+                </div>
+            </div>
+            
+            <p class="instruction">
+                <i class="fas fa-gift"></i> Click the pink gift box above to reveal your special message
+            </p>
+        </div>
+    </div>
+
+    <!-- Love Letter Page -->
+    <div id="lovePage" class="page love-page">
+        <div class="love-container">
+            <!-- Optional: Add a reset button if you want to restart -->
+            <button class="restart-button" onclick="location.reload()" style="
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: linear-gradient(135deg, #ff6b8b 0%, #ffafbd 100%);
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 25px;
+                cursor: pointer;
+                z-index: 1000;
+                font-family: 'Quicksand', sans-serif;
+                font-weight: 600;
+                box-shadow: 0 5px 15px rgba(255, 107, 139, 0.3);
+            ">
+                <i class="fas fa-redo"></i> Restart
+            </button>
+            
+            <!-- Header -->
+            <header class="love-header">
+                <h1 class="love-title">For My Nono Popo Dodo 💖</h1>
+                <div class="days-counter">
+                    <i class="fas fa-calendar-heart"></i>
+                    <span id="daysTogether">Loading our journey...</span>
+                </div>
+            </header>
+            
+            <!-- Photo Gallery -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-images"></i> Our Beautiful Memories
+                </h2>
+                <div class="photo-grid" id="photoGrid">
+                    <!-- Photo 1 - REPLACE WITH YOUR PHOTO -->
+                    <div class="photo-item">
+                        <img src="./img/IMG_0613.JPG" alt="Our special moment" class="real-photo">
+                        <div class="photo-text">Our Breakfast Date 💕</div>
+                    </div>
+                    
+                    <!-- Photo 2 - REPLACE WITH YOUR PHOTO -->
+                    <div class="photo-item">
+                        <img src="./img/IMG_0614.JPG" alt="Beautiful memory" class="real-photo">
+                        <div class="photo-text">Adventure Together ✨</div>
+                    </div>
+                    
+                    <!-- Photo 3 - REPLACE WITH YOUR PHOTO -->
+                    <div class="photo-item">
+                        <img src="./img/IMG_0617.JPG" alt="Cherished memory" class="real-photo">
+                        <div class="photo-text">Happy Chicken Date 🥰</div>
+                    </div>
+                    
+                    <!-- Photo 4 - REPLACE WITH YOUR PHOTO -->
+                    <div class="photo-item">
+                        <img src="./img/camphoto_1903590565.jpg" alt="Together forever" class="real-photo">
+                        <div class="photo-text">Nonoh Chit Tone lyy</div>
+                    </div>
+
+                     <!-- Photo 5 - REPLACE WITH YOUR PHOTO -->
+                    <div class="photo-item">
+                        <img src="./img/camphoto_341603450.jpg" alt="Together forever" class="real-photo">
+                        <div class="photo-text">Dr ll Nonoh Chit Tone lyy bl</div>
+                    </div>
+
+                     <!-- Photo 6 - REPLACE WITH YOUR PHOTO -->
+                    <div class="photo-item">
+                        <img src="./img/IMG_0490.JPG" alt="Together forever" class="real-photo">
+                        <div class="photo-text">Dr ka tot yat sayr(ရှလွတ်)</div>
+                    </div>
+
+
+                </div>
+                
+                <!-- Optional Upload Button -->
+                <div class="upload-section" style="text-align: center; margin-top: 20px;">
+                    <label for="photoUpload" class="upload-button">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        Add More Memories
+                    </label>
+                    <input type="file" id="photoUpload" accept="image/*" multiple style="display: none;">
+                </div>
+            </section>
+            
+            <!-- Video Section -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-video"></i> Our Special Video
+                </h2>
+                <div class="video-container">
+                    <!-- Your Video Player - REPLACE WITH YOUR VIDEO -->
+                    <div class="video-wrapper">
+                        <video id="ourVideo" class="love-video" controls poster="./img/FF0F8FB0-F90E-4D5E-A158-4B8892C237C6.png">
+                            <source src="./Video/-8792711662459238867.mp4" type="video/mp4">
+                            <source src="./Video/2548249712206874814.mp4" type="video/webm">
+                            Your browser doesn't support the video tag.
+                        </video>
+                        <div class="video-overlay">
+                            <div class="play-button" id="playButton">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <p class="play-text">Click to play our special moments</p>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Our Journey Together</h3>
+                        <p style="color: var(--light-text); font-style: italic;">
+                            A collection of our happiest moments 💕
+                        </p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Love Letter -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-heart"></i> My Love Letter To You
+                </h2>
+                <div class="letter-container">
+                    <div class="letter-date">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span id="currentDate">Today</span>
+                    </div>
+                    <div class="letter-content">
+                        <p>
+                            My dearest love,<br><br>
+                            
+                            Every day with you feels like a beautiful dream I never want to wake up from. You are my sunshine in the morning and my peace at night. I love you more with every heartbeat. You complete me in ways I never imagined possible. Forever yours, now and always.
+                        </p>
+                        
+                        <p>
+                            I know I've hurt you, and for that, I'm truly sorry. You. mean more to me than words could ever express, and seeing you upset breaks my heart. I promise to listen better, love deeper, and do wharever it takes to make things right. You're the most important person in my world, and I'll spend every day proving how much you mean to me. Please forgive me. I love you endlessly.
+                        </p>
+                        
+                        <p>
+                            I promise to be a better person for you, for us. I'am deeply sorry for raising my voice-it was wrong, and it doesn't reflect how much i cherish you. I will work every day to be patient, more understanding,and the parter you truly deserve. Your happiness and peace mean everything to me, and i vow to protect them with kindness, respect, and gentle words from now on.
+                        </p>
+                        
+                        <span class="signature">With All My Love Forever 💕</span>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Footer -->
+            <footer class="love-footer">
+                <div class="footer-heart">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <p class="footer-text">
+                    Made with <i class="fas fa-heart" style="color: var(--primary-pink);"></i> 
+                    for the most special person in my life
+                </p>
+                <p style="color: var(--light-text); margin-top: 10px; font-size: 0.9rem;">
+                    This digital gift will stay with us forever 💖
+                </p>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Heart Rain Container -->
+    <div class="heart-rain" id="heartRain"></div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // DOM Elements
+            const giftPage = document.getElementById('giftPage');
+            const lovePage = document.getElementById('lovePage');
+            const giftBox = document.getElementById('giftBox');
+            const heartRain = document.getElementById('heartRain');
+            const daysTogether = document.getElementById('daysTogether');
+            const currentDate = document.getElementById('currentDate');
+            const photoUpload = document.getElementById('photoUpload');
+
+            // State
+            let heartRainInterval = null;
+            let giftOpened = false;
+
+            // Initialize
+            init();
+
+            function init() {
+                // Calculate days together
+                calculateDaysTogether();
+                
+                // Set current date
+                setCurrentDate();
+                
+                // Setup video player
+                setupVideoPlayer();
+                
+                // Setup photo upload
+                setupPhotoUpload();
+                
+                // Setup event listeners
+                setupEventListeners();
+                
+                // Start heart rain on gift page
+                startHeartRain();
+            }
+
+            function setupEventListeners() {
+                // Gift box click - only works once
+                giftBox.addEventListener('click', openGift);
+                
+                // Keyboard support
+                document.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' && !giftOpened) {
+                        openGift();
+                    }
+                });
+            }
+
+            function setupVideoPlayer() {
+                const video = document.getElementById('ourVideo');
+                const videoOverlay = document.querySelector('.video-overlay');
+                const playButton = document.getElementById('playButton');
+                
+                if (video && playButton) {
+                    playButton.addEventListener('click', () => {
+                        video.play();
+                        videoOverlay.classList.add('hidden');
+                    });
+                    
+                    video.addEventListener('pause', () => {
+                        videoOverlay.classList.remove('hidden');
+                    });
+                    
+                    video.addEventListener('ended', () => {
+                        videoOverlay.classList.remove('hidden');
+                    });
+                }
+            }
+
+            function setupPhotoUpload() {
+                if (photoUpload) {
+                    photoUpload.addEventListener('change', function(e) {
+                        if (e.target.files.length > 0) {
+                            // Show success message
+                            alert('Photos uploaded successfully! 💖\n(Note: For real uploads, you would need server-side code)');
+                            
+                            // Reset input
+                            photoUpload.value = '';
+                        }
+                    });
+                }
+            }
+
+            function calculateDaysTogether() {
+                // ⭐⭐ CHANGE THIS TO YOUR ACTUAL START DATE ⭐⭐
+                const togetherDate = new Date('2025-04-16'); // Change this date!
+                const today = new Date();
+                const timeDiff = today.getTime() - togetherDate.getTime();
+                const days = Math.floor(timeDiff / (1000 * 3600 * 24));
+                
+                daysTogether.textContent = `${days} Amazing Days Together`;
+            }
+
+            function setCurrentDate() {
+                const today = new Date();
+                const options = { 
+                    year: 'numeric', 
+                    month: 'long', 
+                    day: 'numeric',
+                    weekday: 'long'
+                };
+                currentDate.textContent = today.toLocaleDateString('en-US', options);
+            }
+
+            function openGift() {
+                // Prevent multiple clicks
+                if (giftOpened) return;
+                giftOpened = true;
+                
+                // Disable further clicks on gift box
+                giftBox.style.pointerEvents = 'none';
+                
+                // 1. Animate gift box explosion
+                giftBox.style.animation = 'giftExplode 1s ease forwards';
+                
+                // 2. Create massive heart explosion
+                createHeartExplosion();
+                
+                // 3. Stop the heart rain
+                stopHeartRain();
+                
+                // 4. Hide the entire gift page after explosion
+                setTimeout(() => {
+                    // Fade out gift page
+                    giftPage.classList.add('hidden');
+                    
+                    // Show love page after gift page disappears
+                    setTimeout(() => {
+                        lovePage.classList.add('active');
+                        
+                        // Start subtle hearts on love page
+                        startLovePageHearts();
+                    }, 800);
+                }, 1000);
+            }
+
+            function startHeartRain() {
+                // Clear existing interval
+                if (heartRainInterval) clearInterval(heartRainInterval);
+                
+                // Clear existing hearts
+                heartRain.innerHTML = '';
+                
+                // Create hearts continuously
+                heartRainInterval = setInterval(createFallingHeart, 300);
+            }
+
+            function stopHeartRain() {
+                if (heartRainInterval) {
+                    clearInterval(heartRainInterval);
+                    heartRainInterval = null;
+                }
+                
+                // Fade out existing hearts
+                const hearts = heartRain.querySelectorAll('.heart');
+                hearts.forEach(heart => {
+                    heart.style.transition = 'opacity 0.5s ease';
+                    heart.style.opacity = '0';
+                    setTimeout(() => {
+                        if (heart.parentNode) heart.remove();
+                    }, 500);
+                });
+            }
+
+            function startLovePageHearts() {
+                // Clear any existing hearts
+                heartRain.innerHTML = '';
+                
+                // Create occasional floating hearts (less frequent)
+                heartRainInterval = setInterval(createFloatingHeart, 1500);
+            }
+
+            function createFallingHeart() {
+                const heart = document.createElement('div');
+                heart.className = 'heart';
+                
+                // Random heart emoji
+                const hearts = ['💖', '💕', '💗', '💓', '💞', '💝', '🥰', '😍'];
+                heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+                
+                // Random properties
+                const left = Math.random() * 100;
+                const size = Math.random() * 30 + 20;
+                const duration = Math.random() * 3 + 5;
+                const delay = Math.random() * 2;
+                
+                heart.style.left = `${left}%`;
+                heart.style.fontSize = `${size}px`;
+                heart.style.animationDuration = `${duration}s`;
+                heart.style.animationDelay = `${delay}s`;
+                
+                heartRain.appendChild(heart);
+                
+                // Remove after animation
+                setTimeout(() => {
+                    if (heart.parentNode) heart.remove();
+                }, (duration + delay) * 1000);
+            }
+
+            function createFloatingHeart() {
+                const heart = document.createElement('div');
+                heart.className = 'heart';
+                
+                // Random heart emoji
+                const hearts = ['💖', '💕', '💗'];
+                heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+                
+                // Random properties - slower and more subtle
+                const left = Math.random() * 100;
+                const size = Math.random() * 15 + 15;
+                const duration = Math.random() * 5 + 10;
+                const delay = Math.random() * 3;
+                
+                heart.style.left = `${left}%`;
+                heart.style.fontSize = `${size}px`;
+                heart.style.animationDuration = `${duration}s`;
+                heart.style.animationDelay = `${delay}s`;
+                heart.style.opacity = '0.4';
+                
+                heartRain.appendChild(heart);
+                
+                // Remove after animation
+                setTimeout(() => {
+                    if (heart.parentNode) heart.remove();
+                }, (duration + delay) * 1000);
+            }
+
+            function createHeartExplosion() {
+                // Create 60 hearts for explosion
+                for (let i = 0; i < 60; i++) {
+                    setTimeout(() => {
+                        const heart = document.createElement('div');
+                        heart.className = 'explosion-heart';
+                        
+                        // Random heart emoji
+                        const hearts = ['💖', '💕', '💗', '💓', '💞', '💝'];
+                        heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+                        
+                        const size = Math.random() * 40 + 30;
+                        const angle = Math.random() * 360;
+                        const distance = Math.random() * 400 + 200;
+                        
+                        // Calculate start position (center of gift box)
+                        const giftBoxRect = giftBox.getBoundingClientRect();
+                        const startX = giftBoxRect.left + giftBoxRect.width / 2;
+                        const startY = giftBoxRect.top + giftBoxRect.height / 2;
+                        
+                        // Calculate end position
+                        const endX = Math.cos(angle * Math.PI / 180) * distance;
+                        const endY = Math.sin(angle * Math.PI / 180) * distance;
+                        
+                        // Set CSS variables for animation
+                        heart.style.setProperty('--endX', `${endX}px`);
+                        heart.style.setProperty('--endY', `${endY}px`);
+                        
+                        // Position heart
+                        heart.style.left = `${startX}px`;
+                        heart.style.top = `${startY}px`;
+                        heart.style.fontSize = `${size}px`;
+                        heart.style.zIndex = '10000';
+                        heart.style.animation = 'heartExplode 1.5s ease-out forwards';
+                        
+                        document.body.appendChild(heart);
+                        
+                        // Remove after animation
+                        setTimeout(() => {
+                            if (heart.parentNode) heart.remove();
+                        }, 1500);
+                    }, i * 15);
+                }
+            }
+
+            // Photo hover effects
+            const photoItems = document.querySelectorAll('.photo-item');
+            photoItems.forEach(item => {
+                item.addEventListener('mouseenter', () => {
+                    const img = item.querySelector('.real-photo');
+                    if (img) {
+                        img.style.transform = 'scale(1.05)';
+                    }
+                });
+                
+                item.addEventListener('mouseleave', () => {
+                    const img = item.querySelector('.real-photo');
+                    if (img) {
+                        img.style.transform = 'scale(1)';
+                    }
+                });
+            });
+
+            // Initialize console message
+            console.log('🎁 Romantic Gift Box Website Loaded! 💖');
+            console.log('⭐ Click the gift box to reveal the surprise! ⭐');
+            console.log('⭐ Remember to change the start date in calculateDaysTogether() function! ⭐');
+        });
+    </script>
+</body>
+</html>
